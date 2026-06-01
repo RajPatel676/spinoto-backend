@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor/System
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# User Uploads
+uploads/*
+!uploads/.gitkeep
